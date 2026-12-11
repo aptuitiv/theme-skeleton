@@ -10,5 +10,12 @@
 .FooterNav {
     list-style: none;
     padding-left: 0;
+    text-align: center;
     text-transform: var(--FooterNav-textTransform);
+}
+
+@media (--m-lg) {
+    .FooterNav {
+        text-align: left;
+    }
 }

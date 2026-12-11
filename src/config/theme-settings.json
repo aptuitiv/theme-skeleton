@@ -58,6 +58,54 @@
             "description": "Content for the footer that is used on all pages",
             "fields": [
                 {
+                    "name": "footerNavigationMenu",
+                    "label": "Which navigation menu to use in the footer",
+                    "type": "radio",
+                    "defaultValue": "main",
+                    "options": {
+                        "main": "Same as the main navigation menu",
+                        "footer": "Use the separate footer navigation menu"
+                    }
+                },
+                {
+                    "name": "footerShowSocial",
+                    "label": "Show social icons (large screens)",
+                    "type": "switch",
+                    "description": "Show the social icons in the footer on large screens. They render after the navigation and above the address.",
+                    "defaultValue": "yes"
+                },
+                {
+                    "name": "footerShowSocialSm",
+                    "label": "Show social icons (small screens)",
+                    "type": "switch",
+                    "description": "Show the social icons in the footer on small screens. Use together with the large-screen toggle to control each independently.",
+                    "defaultValue": "yes"
+                },
+                {
+                    "name": "footerShowAddress",
+                    "label": "Show address",
+                    "type": "switch",
+                    "defaultValue": "yes"
+                },
+                {
+                    "name": "footerShowEmail",
+                    "label": "Show email",
+                    "type": "switch",
+                    "defaultValue": "no"
+                },
+                {
+                    "name": "footerShowPhone",
+                    "label": "Show phone number",
+                    "type": "switch",
+                    "defaultValue": "yes"
+                },
+                {
+                    "name": "footerShowCredit",
+                    "label": "Show Aptuitiv credit",
+                    "type": "switch",
+                    "defaultValue": "yes"
+                },
+                {
                     "name": "footerLogo",
                     "label": "Logo",
                     "type": "image",
